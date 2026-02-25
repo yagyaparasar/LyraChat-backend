@@ -1,0 +1,46 @@
+{
+    "name": "lyrachat-backend",
+    "version": "1.0.0",
+    "description": "This is the backend script of the LyraChat",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node scr/index.js",
+        "dev": "node scr/index.js",
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Vivek8749/LyraChat.git"
+    },
+    "author": "Vivek",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/Vivek8749/LyraChat/issues"
+    },
+    "homepage": "https://github.com/Vivek8749/LyraChat#readme",
+    "dependencies": {
+        "@google/genai": "^1.28.0",
+        "bcryptjs": "^3.0.3",
+        "cloudinary": "^2.8.0",
+        "cookie-parser": "^1.4.7",
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.3",
+        "express": "^5.1.0",
+        "google-auth-library": "^10.5.0",
+        "jsonwebtoken": "^9.0.2",
+        "mongoose": "^8.19.3",
+        "multer": "^2.0.2",
+        "socket.io": "^4.8.1"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.39.1",
+        "eslint": "^9.39.1",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-prettier": "^5.5.4",
+        "globals": "^16.5.0",
+        "nodemon": "^3.1.10",
+        "prettier": "^3.6.2"
+    }
+}
